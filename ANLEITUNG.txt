@@ -1,0 +1,174 @@
+﻿========================================================================
+ LINKPAGE - ALLIANZ SCHAFFRATH & SEIFERT OHG
+ Anleitung: Veröffentlichen über GitHub Pages
+========================================================================
+
+Diese Seite ist eine reine HTML-Seite. Es muss nichts installiert,
+kompiliert oder programmiert werden - Dateien hochladen genügt.
+
+
+------------------------------------------------------------------------
+ INHALT DES ORDNERS
+------------------------------------------------------------------------
+
+  index.html               Die komplette Seite (HTML, Design und Skript)
+  favicon.svg              Allianz-Logo als Symbol im Browser-Tab
+  assets/banner.jpg        Agenturbanner im Kopfbereich
+  assets/fachagentur.png   Fachagentur-Plakette auf dem Ladescreen
+  ANLEITUNG.txt            Diese Datei
+  README.md                Kurzfassung für GitHub
+
+WICHTIG: Die Ordnerstruktur muss erhalten bleiben. Die Datei index.html
+gehört direkt in die oberste Ebene, die beiden Bilder in den Unterordner
+"assets". Wird das getrennt, fehlen auf der Seite Banner und Ladescreen.
+
+
+------------------------------------------------------------------------
+ TEIL 1 - GITHUB-KONTO UND REPOSITORY
+------------------------------------------------------------------------
+
+Falls noch kein Konto besteht:
+
+  1. github.com aufrufen und auf "Sign up" klicken.
+  2. E-Mail-Adresse, Passwort und Benutzernamen vergeben.
+     Der Benutzername taucht später in der Internetadresse auf.
+     Beispiel: Benutzername "allianz-wolmirstedt" ergibt die Adresse
+     https://allianz-wolmirstedt.github.io/SocialPage/
+  3. Die E-Mail-Adresse über den zugesandten Link bestätigen.
+
+Repository anlegen:
+
+  4. Oben rechts auf das "+" klicken und "New repository" wählen.
+  5. Bei "Repository name" eintragen:  SocialPage
+  6. Die Einstellung "Public" wählen.
+     Hinweis: "Private" funktioniert mit GitHub Pages nur in kostenpflichtigen
+     Tarifen. Für eine öffentliche Linkpage ist "Public" ohnehin richtig.
+  7. Kein Haken bei "Add a README file" - die Datei ist bereits vorhanden.
+  8. Auf "Create repository" klicken.
+
+
+------------------------------------------------------------------------
+ TEIL 2 - DATEIEN HOCHLADEN
+------------------------------------------------------------------------
+
+  1. Das ZIP-Archiv auf dem Rechner entpacken (Rechtsklick >
+     "Alle extrahieren").
+  2. Im leeren Repository auf den Link "uploading an existing file"
+     klicken. Ist das Repository nicht mehr leer, stattdessen den Weg
+     über "Add file" > "Upload files" nehmen.
+  3. Ein Explorer-Fenster mit dem entpackten Ordner öffnen. Den INHALT
+     des Ordners markieren (Strg+A) - also index.html, favicon.svg,
+     ANLEITUNG.txt, README.md und den Ordner "assets".
+  4. Die markierten Elemente mit der Maus in das Browser-Fenster ziehen.
+     Der Unterordner "assets" wird dabei automatisch mit übernommen.
+  5. Warten, bis alle Dateien in der Liste erscheinen.
+  6. Ganz unten auf den grünen Knopf "Commit changes" klicken.
+
+
+------------------------------------------------------------------------
+ TEIL 3 - GITHUB PAGES AKTIVIEREN
+------------------------------------------------------------------------
+
+  1. Im Repository oben auf den Reiter "Settings" klicken.
+  2. In der linken Seitenleiste den Punkt "Pages" wählen.
+  3. Unter "Build and deployment" bei "Source" die Option
+     "Deploy from a branch" einstellen.
+  4. Darunter bei "Branch" auswählen:
+
+         Branch: main          Ordner: / (root)
+
+  5. Auf "Save" klicken.
+  6. Ein bis drei Minuten warten und die Seite im Browser neu laden.
+     Oben erscheint dann ein grüner Kasten mit der fertigen Adresse:
+
+         https://BENUTZERNAME.github.io/SocialPage/
+
+Diese Adresse ist der Link, der in die Profile bei Instagram, Facebook
+und TikTok eingetragen wird (dort jeweils im Feld "Website" bzw.
+"Link in Bio").
+
+
+------------------------------------------------------------------------
+ TEIL 4 - SPÄTER ETWAS ÄNDERN
+------------------------------------------------------------------------
+
+  1. Im Repository auf die Datei index.html klicken.
+  2. Rechts oben auf das Stift-Symbol ("Edit this file") klicken.
+  3. Änderung vornehmen.
+  4. Unten auf "Commit changes" klicken.
+
+Die Seite aktualisiert sich danach innerhalb von ein bis zwei Minuten
+von selbst. Ändert sich im Browser nichts, hilft ein harter Neuladen
+mit Strg+F5.
+
+Was sich sinnvoll ändern lässt - alle Stellen sind in index.html
+kommentiert:
+
+  LINKS
+    Im Abschnitt "LINKS". Je Eintrag gibt es drei Angaben:
+      href="..."                die Zieladresse
+      <span class="t">...       die fette Zeile (Titel)
+      <span class="s">...       die kleine Zeile darunter
+    Einen Eintrag entfernen: den kompletten Block von <a class="link" ...>
+    bis </a> löschen.
+    Beim Umsortieren die Nummern style="--i:0", "--i:1", "--i:2" ...
+    fortlaufend neu vergeben - sie steuern nur die Reihenfolge, in der
+    die Knöpfe beim Laden eingeblendet werden.
+
+  FARBEN
+    Ganz oben im Abschnitt ":root". Dort stehen die offiziellen
+    Allianz-Farbwerte, jeweils mit Kommentar, wofür sie verwendet werden.
+
+  BILDER
+    Die Dateien im Ordner "assets" durch neue mit demselben Dateinamen
+    ersetzen.
+
+  TELEFONNUMMER
+    Steht zweimal im Block des Knopfes "Direkt anrufen": einmal technisch
+    in href="tel:+493920122712" und einmal sichtbar als Text.
+    Beide Stellen ändern.
+
+
+------------------------------------------------------------------------
+ VERWENDETE FARBEN
+------------------------------------------------------------------------
+
+Alle Farben stammen aus dem offiziellen Allianz Design System:
+
+  #003781   Allianz Blue - Hauptfarbe, Profilbild, Hauptknopf
+  #00266d   Dunkelblau - Verläufe und Hover
+  #006192   Mittelblau - Links, Facebook-Akzent, Chips
+  #007ab3   Interaktivblau - Akzente
+  #009de6   Hellblau - Fokusrahmen (Tastaturbedienung)
+  #f86200   Allianz Orange - Akzent Google-Bewertung
+  #3da556   Allianz Grün - Akzent WhatsApp
+  #bd417f   Allianz Beere - Akzent Instagram
+  #414141   Textfarbe
+  #767676   Zweitrangiger Text
+  #ececec   Trennlinien und Flächen
+  #1a3a63   Hintergrund des Banners (für den nahtlosen Übergang)
+
+Als Schrift wird "Allianz Neo" verwendet, sofern sie auf dem jeweiligen
+Gerät installiert ist. Andernfalls greift automatisch die Systemschrift
+des Geräts - die Seite sieht dadurch auf jedem Rechner sauber aus, auch
+ohne installierte Hausschrift.
+
+
+------------------------------------------------------------------------
+ HINWEISE
+------------------------------------------------------------------------
+
+- Der dunkle Modus wird automatisch übernommen, wenn das Gerät des
+  Besuchers darauf eingestellt ist. Es ist kein Umschalter nötig.
+- Der Ladescreen mit der Fachagentur-Plakette verschwindet, sobald alles
+  geladen ist: frühestens nach 0,9 Sekunden, spätestens nach
+  3,5 Sekunden. Er kann die Seite also nicht blockieren.
+- Die Jahreszahl in der Fußzeile stellt sich jedes Jahr selbst um.
+- Impressum und Datenschutz verweisen auf die bestehenden Seiten unter
+  vertretung.allianz.de. Damit ist die Linkpage rechtlich angebunden;
+  eine eigene Datenschutzerklärung ist nicht nötig, solange die Seite
+  keine Daten erhebt - was hier nicht der Fall ist. Es werden keine
+  Cookies gesetzt und keine externen Dienste eingebunden, daher ist auch
+  kein Cookie-Banner erforderlich.
+
+========================================================================
